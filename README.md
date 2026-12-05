@@ -2,6 +2,9 @@
 
 Clean, audit-trail **Metric Quantity Takeoff** (`m`, `m2`, `m3`, `No.`) structured specifically for **Quantity Surveyors, Estimators, and Main Contractors** in **Australia (ASMM), the UK (RICS NRM2), and Singapore (SMM2)**.
 
+> **Free Online Engineering Calculators:** [5 Browser-Local AEC Takeoff & Steel Calculators](https://dat53xd9-arch.github.io/aec-engineering-calculators/)
+> **Need 3 Complete Production BOQ Workbooks (Office NRM2 GBP + Villa ASMM AUD + PEB Warehouse USD) with 3-Subcontractor Bid-Leveling & Outlier Flags?** → [**Get Metric BOQ Master Kit PRO ($39)**](https://buy.polar.sh/polar_cl_WTo3gTam2fqsdGnq2nmJWfJv5EwnTXUTJchGx1ugh0l) | [**1D Rebar & Steel Optimizer PRO v1.1 ($29)**](https://buy.polar.sh/polar_cl_R9cUEoqqpzDx6vg0GOeUJP4K2YyHy3eW3Eg702BjrG8)
+
 ![Metric BOQ Trade Breakdown](sample_output/sample_boq_preview.png)
 
 ---
